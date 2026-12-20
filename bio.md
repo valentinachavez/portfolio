@@ -1,3 +1,0 @@
-# BIO
-
-Valentina Chavez (b. 2002, Redlands, CA). In 2023, she received degrees in Art History with emphasis on Museum Studies and Art with emphasis on Painting at the University of California, Santa Barbara. Chavez received her degree in Art from the College of Creative Studies at UCSB and participated in the departmental Art Honors Program. She works as a studio assistant in Summerland, CA. Chavez has already been included in several exhibitions including 10 People, Breast Fest, and Secret Shape at the Glass Box Gallery in Santa Barbara, CA. Her work was most recently shown at the CCS Gallery in a solo exhibition titled Biophilia and her work was exhibited in tributaries at the Art, Design, & Architecture Museum at UCSB.
