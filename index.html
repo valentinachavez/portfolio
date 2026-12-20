@@ -1,64 +1,55 @@
 <!DOCTYPE html>
-
-
 <html lang="en">
-
-
 <head>
 	<meta charset="utf-8">
-	<meta http-equiv="Content-Type" content="text/html">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Valentina Chavez</title>
 
-	<title>Valentina Chavez Art Portfolio: Homepage</title>
+	<link rel="icon" href="images/icons/tulip.noto.png">
+	<link rel="apple-touch-icon" href="images/icons/tulip.apple.png">
 
-    	<!-- <link href="./images/favicon.ico" rel="icon"> -->
-    	<!-- <link href="./portfolio.css" rel="stylesheet"> -->
-	<!-- comment -->
-
-	<style>
-
-	</style>
+	<!-- The font (from Google Fonts), then the site's own styles. -->
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Questrial&display=swap">
+	<link rel="stylesheet" href="style.css">
 </head>
 
-
 <body>
+<div class="page" id="top">
 
-<header>
-	<div class="header">
-		<h1>Valentina Chavez Art Portfolio: Homepage</h1>
-		<hr/>
-	</div>
-</header>
+	<!-- ===== Sidebar: the same on every page, except which link has class="current" ===== -->
+	<header class="sidebar">
+		<a class="logo" href="./"><img src="images/web/signature.png" alt="Valentina Chavez"></a>
+		<button class="menu-button" aria-label="Menu">☰</button>
+		<nav>
+			<a href="./" class="menu-main current">Work</a>
+			<ul class="menu-sub">
+				<li><a href="paintings/">Paintings</a></li>
+				<li><a href="paper-pulp/">Paper Pulp</a></li>
+				<li><a href="works-on-paper-and-prints/">Works on Paper &amp; Prints</a></li>
+				<li><a href="nikon-coolpix-4600/">Nikon Coolpix 4600</a></li>
+			</ul>
+			<a href="about/" class="menu-main">About</a>
+			<a href="contact/" class="menu-main">Contact</a>
+			<div class="icons">
+				<a href="https://www.instagram.com/nynaclonk/" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 5.8.1 4.9.3 4.1.6c-.8.3-1.5.7-2.1 1.4C1.3 2.6.9 3.3.6 4.1.3 4.9.1 5.8.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.1 1.3.3 2.2.6 2.9.3.8.7 1.5 1.4 2.1.7.7 1.3 1.1 2.1 1.4.8.3 1.6.5 2.9.6 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c1.3-.1 2.2-.3 2.9-.6.8-.3 1.5-.7 2.1-1.4.7-.7 1.1-1.3 1.4-2.1.3-.8.5-1.6.6-2.9.1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.1-1.3-.3-2.2-.6-2.9-.3-.8-.7-1.5-1.4-2.1C21.4 1.3 20.7.9 19.9.6 19.1.3 18.2.1 16.9.1 15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></a>
+				<a href="mailto:valentinachavezart@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20a2 2 0 0 1 2 2v.4l-12 7.2L0 6.4V6a2 2 0 0 1 2-2zm-2 4.7 12 7.2 12-7.2V18a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2z"/></svg></a>
+			</div>
+		</nav>
+	</header>
 
-<main>
-	<div class="row">
-		<div class="col">
-			<h2>Hello!</h2>
+	<!-- ===== The content of this page ===== -->
+	<main>
+		<div class="covers">
+			<a href="paintings/"><img src="images/covers/paintings.jpg" alt=""><span>Paintings</span></a>
+			<a href="paper-pulp/"><img src="images/covers/paper-pulp.jpg" alt=""><span>Paper Pulp</span></a>
+			<a href="works-on-paper-and-prints/"><img src="images/covers/works-on-paper-and-prints.jpg" alt=""><span>Works on Paper &amp; Prints</span></a>
+			<a href="nikon-coolpix-4600/"><img src="images/covers/nikon-coolpix-4600.jpg" alt=""><span>Nikon Coolpix 4600</span></a>
 		</div>
-	</div>
-    <div class="row">
-		<div class="col">
-			<h4>Sections</h4>
-            		- <a href="./about/index.html">About</a>
-            		<br><br>
-			- <a href="./paintings/index.html">Paintings</a>
-            		<br><br>
-            		- <a href="./works-on-paper-and-prints/index.html">Works on Paper & Prints</a>
-            		<br><br>
-            		- <a href="./paper-pulp/index.html">Paper Pulp</a>
-            		<br><br>
-            		- <a href="./nikon-coolpix-4600/index.html">Nikon Coolpix 4600</a>
-            		<br><br>
-		</div>
-	</div>
-</main>
-	
-<footer>
-    <hr/>
-    Valentina Chavez
-</footer>
+	</main>
 
+</div>
+
+<a class="back-to-top" href="#top" aria-label="Back to top">↑</a>
+<script src="site.js"></script>
 </body>
-
-
 </html>
